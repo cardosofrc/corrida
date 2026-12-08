@@ -88,7 +88,7 @@
             </div>
 
             <div class="painel-topo">
-                
+
                 <div class="indicador">
                     <span>Camisas P</span>
                     <strong id="camisaP">0</strong>
@@ -112,9 +112,15 @@
 
             <div class="card">
 
-                <h2 style="margin-bottom: 18px;">
-                    Inscrições
-                </h2>
+                <div class="cabecalhoCard">
+
+                    <h2 style="margin-bottom: 18px;">
+                        Inscrições
+                    </h2>
+
+                    
+
+                </div>
 
                 <div class="filtros">
 
@@ -132,12 +138,12 @@
                         <option value="5 km">5 km</option>
                     </select>
 
-                    <select id="filtroStatus">
+                    <!-- <select id="filtroStatus">
                         <option value="">Todos os status</option>
                         <option value="PENDENTE">Pendente</option>
                         <option value="CONFIRMADO">Confirmado</option>
                         <option value="CANCELADO">Cancelado</option>
-                    </select>
+                    </select> -->
 
                     <select id="filtroTamanho">
                         <option value="">Todos os tamanhos</option>
@@ -147,19 +153,21 @@
                         <option value="GG">GG</option>
                     </select>
 
-                    <button class="btn-atualizar" onclick="carregarInscricoes()">
+                    <!-- <button class="btn-atualizar" onclick="carregarInscricoes()">
                         Atualizar
-                    </button>
+                    </button> -->
+
+                    <button onclick="window.print()" class="btn-atualizar">Imprimir / Salvar PDF</button>
 
                 </div>
 
 
-                <div class="tabela-container">
+                <div class="tabela-container" id="areaImpressao">
 
                     <table>
 
                         <thead>
-
+                            
                             <tr>
                                 <th>Protocolo</th>
                                 <th>Nome</th>
@@ -167,8 +175,8 @@
                                 <th>Percurso</th>
                                 <th>Camisa</th>
                                 <th>Telefone</th>
-                                <th>Status</th>
-                                <th>Ações</th>
+                                <!--<th>Status</th>-->
+                                <!--<th>Ações</th>-->
                             </tr>
 
                         </thead>

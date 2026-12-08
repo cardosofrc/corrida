@@ -158,7 +158,7 @@ function configurarPainelPorPerfil() {
 
     if (ehOperadorStatus && !ehAdministrador) {
         if (titulo) {
-            titulo.textContent = "Inscrições — consulta e atualização de pagamento";
+            titulo.textContent = "Inscrições";
         }
 
         campoBusca.placeholder = "Buscar por nome, CPF ou protocolo";
@@ -171,9 +171,9 @@ function configurarPainelPorPerfil() {
                     <th>Percurso</th>
                     <th>Camisa</th>
                     <th>Telefone</th>
-                    <th>Comprovante</th>
-                    <th>Status</th>
-                    <th>Ações</th>
+                    <!-- <th>Comprovante</th> -->
+                    <!-- <th>Status</th> -->
+                    <!-- <th>Ações</th> -->
                 `;
     } else {
         if (titulo) {
@@ -188,9 +188,9 @@ function configurarPainelPorPerfil() {
                     <th>Percurso</th>
                     <th>Camisa</th>
                     <th>Telefone</th>
-                    <th>Comprovante</th>
-                    <th>Status</th>
-                    <th>Ações</th>
+                    <!-- <th>Comprovante</th> -->
+                    <!-- <th>Status</th> -->
+                    <!-- <th>Ações</th> -->
                 `;
     }
 }
@@ -344,9 +344,9 @@ document
     .getElementById("filtroPercurso")
     .addEventListener("change", aplicarFiltros);
 
-document
-    .getElementById("filtroStatus")
-    .addEventListener("change", aplicarFiltros);
+// document
+//     .getElementById("filtroStatus")
+//     .addEventListener("change", aplicarFiltros);
 
 document
     .getElementById("filtroTamanho")
@@ -367,8 +367,8 @@ function aplicarFiltros() {
     const percurso =
         document.getElementById("filtroPercurso").value;
 
-    const status =
-        document.getElementById("filtroStatus").value;
+    // const status =
+    //     document.getElementById("filtroStatus").value;
     
     const tamanho =
         document.getElementById("filtroTamanho").value;
@@ -397,9 +397,9 @@ function aplicarFiltros() {
                 !percurso ||
                 inscricao.percurso === percurso;
 
-            const correspondeStatus =
-                !status ||
-                inscricao.status_pagamento === status;
+            // const correspondeStatus =
+            //     !status ||
+            //     inscricao.status_pagamento === status;
             
             const correspondeTamanho =
                 !tamanho ||
@@ -409,7 +409,7 @@ function aplicarFiltros() {
                 correspondeCategoria &&
                 correspondeBusca &&
                 correspondePercurso &&
-                correspondeStatus &&
+                // correspondeStatus &&
                 correspondeTamanho
             );
 
@@ -490,20 +490,20 @@ function renderizarTabela(lista) {
                 : celulasAdministrador
             }
 
-                    <td>
+                    <!-- <td>
                         ${inscricao.comprovante_url ? `
                             <button class="btn-status btn-confirmar"
                                 onclick="abrirComprovante('${encodeURIComponent(inscricao.comprovante_url)}')">
                                 Baixar comprovante
                             </button>
                         ` : `<span style="color:#777;">Não enviado</span>`}
-                    </td>
+                    </td> 
 
                     <td>
                         <span class="status ${classeStatus}">
                             ${inscricao.status_pagamento}
                         </span>
-                    </td>
+                    </td> 
 
                     <td>
                         ${inscricao.status_pagamento !== "CONFIRMADO" ? `
@@ -518,7 +518,7 @@ function renderizarTabela(lista) {
                                 onclick="alterarStatus('${inscricao.id}', 'PENDENTE')">
                                 Pendente
                             </button>
-                        ` : ""}
+                        ` : ""} 
 
                         ${(!(ehOperadorStatus && !ehAdministrador) && inscricao.status_pagamento !== "CANCELADO") ? `
                             <button class="btn-status btn-cancelar"
@@ -526,7 +526,7 @@ function renderizarTabela(lista) {
                                 Cancelar
                             </button>
                         ` : ""}
-                    </td>
+                    </td> -->
                 `;
 
         tabela.appendChild(tr);

@@ -116,6 +116,17 @@ button {
     margin-bottom: 25px;
 }
 
+.cabecalhoCard{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-consulta:hover {
+    background: #0d47a1;
+    color: #ffffff;
+}
+
 .indicador {
     background: var(--branco);
     padding: 20px;
@@ -138,7 +149,7 @@ button {
 
 .filtros {
     display: grid;
-    grid-template-columns:repeat(6, 1fr); /* 2fr 1fr 1fr 1fr 1fr; */
+    grid-template-columns:repeat(5, auto); /* 2fr 1fr 1fr 1fr 1fr; */
     gap: 10px;
     margin-bottom: 20px;
 }
@@ -248,5 +259,26 @@ tr:hover {
 
     .painel-topo {
         grid-template-columns: 1fr;
+    }
+}
+
+/* IMPRIMIR RELATÓRIOS */
+@media print {
+    /* Esconde tudo na página */
+    body * {
+      visibility: hidden;
+    }
+
+    /* Mostra apenas a área do relatório e seus filhos */
+    #areaImpressao, #areaImpressao * {
+      visibility: visible;
+    }
+
+    /* Posiciona o relatório no topo esquerdo da folha */
+    #areaImpressao {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
     }
 }
