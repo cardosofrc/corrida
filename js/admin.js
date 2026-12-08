@@ -167,10 +167,10 @@ function configurarPainelPorPerfil() {
                     <th>Protocolo</th>
                     <th>Nome</th>
                     <th>Categoria</th>
-                    <th>CPF</th>
+                    <!-- <th>CPF</th> -->
                     <th>Percurso</th>
                     <th>Camisa</th>
-                    <th>Telefone</th>
+                    <!-- <th>Telefone</th> -->
                     <!-- <th>Comprovante</th> -->
                     <!-- <th>Status</th> -->
                     <!-- <th>Ações</th> -->
@@ -184,10 +184,10 @@ function configurarPainelPorPerfil() {
                     <th>Protocolo</th>
                     <th>Nome</th>
                     <th>Categoria</th>
-                    <th>CPF</th>
+                    <!-- <th>CPF</th> -->
                     <th>Percurso</th>
                     <th>Camisa</th>
-                    <th>Telefone</th>
+                    <!-- <th>Telefone</th> -->
                     <!-- <th>Comprovante</th> -->
                     <!-- <th>Status</th> -->
                     <!-- <th>Ações</th> -->
@@ -468,20 +468,20 @@ function renderizarTabela(lista) {
                     <td>${inscricao.protocolo || ""}</td>
                     <td>${inscricao.nome || ""}</td>
                     <td>${inscricao.sexo || ""}</td>
-                    <td>${inscricao.cpf || ""}</td>
+                    <!-- <td>${inscricao.cpf || ""}</td> -->
                     <td>${inscricao.percurso || ""}</td>
                     <td>${inscricao.tamanho_camisa || ""}</td>
-                    <td>${inscricao.telefone || ""}</td>
+                    <!-- <td>${inscricao.telefone || ""}</td> -->
                 `;
 
         const celulasAdministrador = `
                     <td>${inscricao.protocolo || ""}</td>
                     <td>${inscricao.nome || ""}</td>
                     <td>${inscricao.sexo || ""}</td>
-                    <td>${inscricao.cpf || ""}</td>
+                    <!-- <td>${inscricao.cpf || ""}</td> -->
                     <td>${inscricao.percurso || ""}</td>
                     <td>${inscricao.tamanho_camisa || ""}</td>
-                    <td>${inscricao.telefone || ""}</td>
+                    <!-- <td>${inscricao.telefone || ""}</td> -->
                 `;
 
         tr.innerHTML = `
