@@ -9,12 +9,12 @@
     justify-content: center;
     align-items: center;
     width: 120px;
-    height: 120px;
-    margin: 0 auto;
     margin-bottom: 15px;
     box-shadow: 2px 3px 10px #ccc;
     border-radius: 50%;
     transition: all 100ms ease-in;
+    background-color: whitesmoke;
+    padding: 10px;
 }
 
 .menu-cantos li img{

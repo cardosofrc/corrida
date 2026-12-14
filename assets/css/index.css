@@ -58,7 +58,7 @@ header a i{
     height: 100vh;
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: f;
     justify-content: center;
     background: whitesmoke;
 }
@@ -68,6 +68,7 @@ header a i{
     padding: 10px;
     margin: 10px;
     box-shadow: 2px 3px 10px #123;
+    border-radius: 10px;
 }
 
 .cards{
