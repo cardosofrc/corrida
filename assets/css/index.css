@@ -57,6 +57,7 @@ header a i{
     border: 1px solid ;
     height: 100vh;
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
     background: whitesmoke;
@@ -67,6 +68,11 @@ header a i{
     padding: 10px;
     margin: 10px;
     box-shadow: 2px 3px 10px #123;
+}
+
+.cards{
+    display: flex;
+    flex-direction: row;
 }
 
 .card{
@@ -110,12 +116,21 @@ header a i{
 
 @media screen and (max-width: 768px){
     .main-index{
-       flex-direction: column;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .cards{
+        flex-direction: column;
     }
 }
 
 @media screen and (max-width: 576px){
     .main-index{
+        flex-direction: column;
+    }
+
+    .cards{
         flex-direction: column;
     }
 }
