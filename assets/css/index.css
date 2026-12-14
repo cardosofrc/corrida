@@ -1,3 +1,4 @@
+
 *{
     margin: 0;
     padding: 0;
@@ -59,6 +60,13 @@ header a i{
     align-items: center;
     justify-content: center;
     background: whitesmoke;
+}
+
+.info{
+    text-align: center;
+    padding: 10px;
+    margin: 10px;
+    box-shadow: 2px 3px 10px #123;
 }
 
 .card{
