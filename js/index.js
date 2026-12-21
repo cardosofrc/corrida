@@ -1,8 +1,8 @@
 const SUPABASE_URL =
-    "https://bsadzpxcxoeutockphjm.supabase.co";
+    "Coloque aqui a URL do seu projeto no Supabase";
 
 const SUPABASE_KEY =
-    "sb_publishable_2eNohK0WFyzO2R0Adx9-tg_e_WTPaQv";
+    "Coloque aqui a chave pública fornecida pelo Supabase";
 
 
 const formulario =
@@ -13,8 +13,7 @@ const resultado =
 
 
 function openWhatsApp() {
-    window.open('https://api.whatsapp.com/send/?phone=5586994225846&text=Ol%C3%A1%21+Quero+pagar+a+inscri%C3%A7%C3%A3o+da+1%C2%AA+Corrida+de+Nossa+Senhora+dos+Rem%C3%A9dios+em+esp%C3%A9cie.&type=phone_number&app_absent=0'
-    );
+    window.open('Texto e contato do WhatsApp');
 }
 
 
