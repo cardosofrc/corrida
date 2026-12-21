@@ -1,99 +1,35 @@
-<!doctype html>
-<html lang="pt-BR">
+<!DOCTYPE html>
+<html lang="pr-br">
 
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>1ª Corrida de N. Sra. dos Remédios</title>
-
-  <meta name="description" content="Corrida em Buriti dos Lopes - PI. 19 de dezembro de 2026." />
-
-  <link rel="stylesheet" href="css/index.css" />
-
-  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="assets/css/index.css">
+    
+    <title>PNSR</title>
 </head>
 
 <body>
-  <!-- =========================
-     CABEÇALHO
-    ========================== -->
+    <header>
+        <!-- <a href="index.html"><i class='bx bxs-chevrons-left'></i></a> -->
+        <div></div>
+        <img src="assets/img/logo.png" alt="NSR">
+        <a href="index.html"><i class='bx bx-home'></i></a>
+    </header>
 
-  <header>
-    <div class="navbar">
-      <img src="img/Nossa Senhora com Menino Jesus-1.png" alt="logo">
+    <main class="main-index">
 
-      <div class="logo">
-        <p>1ª Corrida de <span>Nossa Senhora dos Remédios</span></p>
-      </div>
-
-      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-controls="menu-principal" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-
-      <nav id="menu-principal" class="menu-principal">
-        <a href="#inicio">A Corrida</a>
-        <!-- <a href="#inscricao">Inscrição</a> -->
-        <a href="#pix">Pagamento</a>
-        <a href="consulta.html">Minha inscrição</a>
-      </nav>
-    </div>
-  </header>
-
-  <!-- =========================
-        HERO
-    ========================== -->
-
-  <main>
-
-    <section class="hero" id="inicio">
-      <div class="hero-content">
-        <h1>1ª Corrida de <span>Nossa Senhora dos Remédios</span></h1>
-
-        <p class="hero-description">
-          Uma corrida de rua para celebrar a fé, a saúde, a superação e a
-          união da nossa comunidade. <br>
-          Troféu para o 1º, 2º e 3º lugar masculino e feminino. Somente para o percurso de 5 km. <br>
-          O dinheiro arrecadado é em prol da construção do Centro de Evangelização da Paróquia Nossa Senhora dos Remédios
-        </p>
-
-        <!-- <a href="#" class="btn btn-primary"> INSCRIÇÕES ENCERRADAS </a> -->
-
-        <a href="consulta.html" class="btn btn-light"> MINHA INSCRIÇÃO </a>
-      </div>
-    </section>
-
-    <!-- =========================
-        INSCRIÇÃO
-    ========================== -->
-
-    <section id="inscricao">
-      <div class="inscricao-container">
-        <div class="info-inscricao">
-          <h3 style="color: gold;">Inscrições encerradas!</h3>
-     
-            <strong>1º Corrida de Nossa Senhora dos Remédios!</strong>
-          
-          <!-- <div class="preco">R$ 60,00</div> -->
-
-          <br><br>
-          <p>
-            Aguarde a publicação da data de entrega do seu kit que inclui a camisa, medalha e oração de Nossa
-            Senhora dos Remédios.
-          </p>
-
-          <ul>
-            <!-- <li>Somente 300 vagas</li> -->
-            <li>3 km ou 5 km</li>
-            <li>Categorias: Masculino e Feminino</li>
-            <li>Camisa P, M, G ou GG</li>
-            <li>Pagamento via PIX ou em espécie</li>
-          </ul>
+        <div class="info">
+            <h3>1ª Corrida de Nossa Senhora dos Remédios</h3>
+            <hr>
+            <h4 style="color: brown;">Entrega dos kits:</h4>
+            <p>Dia 18 (sexta-feira): 9:00 na Igreja Matriz</p>
+            <p>Dia 19 (sábado): 15:00 na Praça Antônio Romão</p>
+            <span style="text-decoration: underline;">Exclusivo para os participantes de outras cidades</span>
         </div>
 
+<<<<<<< HEAD
         <form class="formulario" id="formInscricao"> 
           <div class="section-title">
             <h2>Faça sua inscrição</h2>
@@ -106,13 +42,34 @@
               <label for="nome"> Nome completo * </label>
 
               <input type="text" id="nome" placeholder="Digite seu nome completo" required />
+=======
+        <div class="cards">
+            <!-- <div class="card">
+                <a href="liturgia.html">
+                    <div class="card-body">
+                        <i class='bx bx-church'></i>
+                        <h5>Liturgia diária</h5>
+                    </div>
+                </a>
+            </div> -->
+            <div class="card">
+                <a href="oe.html">
+                    <div class="card-body">
+                        <i class='bx bx-bookmark-alt-plus'></i>
+                        <h5>Orações Eucarísticas</h5>
+                    </div>
+                </a>
+>>>>>>> 2a8f8dfe26d02d407eb24467d493508b91cd3e2a
             </div>
-
-            <div class="campo">
-              <label for="cpf"> CPF * </label>
-
-              <input type="text" id="cpf" placeholder="000.000.000-00" required />
+            <div class="card">
+                <a href="cantos.html">
+                    <div class="card-body">
+                        <i class='bx bx-music'></i>
+                        <h5>Cantos para missas</h5>
+                    </div>
+                </a>
             </div>
+<<<<<<< HEAD
 
             <div class="campo">
               <label for="nascimento"> Data de nascimento * </label>
@@ -337,6 +294,11 @@
     })();
   </script>
 
+=======
+        </div>
+
+    </main>
+>>>>>>> 2a8f8dfe26d02d407eb24467d493508b91cd3e2a
 </body>
 
 </html>
