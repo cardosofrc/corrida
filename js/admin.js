@@ -1,8 +1,8 @@
 const SUPABASE_URL =
-    "https://bsadzpxcxoeutockphjm.supabase.co";
+    "URL do Supabase";
 
 const SUPABASE_KEY =
-    "sb_publishable_2eNohK0WFyzO2R0Adx9-tg_e_WTPaQv";
+    "sb_publishable_ ...";
 
 
 const areaLogin =
